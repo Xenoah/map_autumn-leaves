@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:47:07Z",
+  "generatedAt": "2026-12-02T02:42:43Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "ok (12)",
@@ -99,7 +99,7 @@
     },
     "nikko-temples": {
       "status": "full",
-      "observedAt": "2026-11-23",
+      "observedAt": "2026-12-02",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
@@ -379,6 +379,7 @@
         "events": {
           "kaedeKoyo": "2026-11-30",
           "ichouKoyo": "2026-10-26",
+          "kaedeRakuyo": "2026-12-01",
           "ichouRakuyo": "2026-11-19"
         }
       },
@@ -406,7 +407,9 @@
         "name": "宇都宮",
         "lat": 36.5483,
         "lon": 139.8683,
-        "events": {}
+        "events": {
+          "kaedeKoyo": "2026-12-01"
+        }
       },
       {
         "name": "福井",
@@ -421,7 +424,8 @@
         "lat": 36.405,
         "lon": 139.06,
         "events": {
-          "ichouKoyo": "2026-11-19"
+          "ichouKoyo": "2026-11-19",
+          "ichouRakuyo": "2026-12-01"
         }
       },
       {
@@ -483,6 +487,7 @@
         "lat": 34.975,
         "lon": 138.4033,
         "events": {
+          "kaedeKoyo": "2026-12-01",
           "ichouKoyo": "2026-11-27"
         }
       },
@@ -556,7 +561,9 @@
         "name": "岡山",
         "lat": 34.685,
         "lon": 133.925,
-        "events": {}
+        "events": {
+          "kaedeKoyo": "2026-12-01"
+        }
       },
       {
         "name": "神戸",
@@ -589,7 +596,8 @@
         "lon": 135.8367,
         "events": {
           "kaedeKoyo": "2026-11-20",
-          "ichouKoyo": "2026-11-27"
+          "ichouKoyo": "2026-11-27",
+          "ichouRakuyo": "2026-12-01"
         }
       },
       {
@@ -602,7 +610,9 @@
         "name": "佐賀",
         "lat": 33.265,
         "lon": 130.305,
-        "events": {}
+        "events": {
+          "ichouKoyo": "2026-12-01"
+        }
       },
       {
         "name": "大分",
