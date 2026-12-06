@@ -131,11 +131,13 @@ jobs:
           path: dist
       - name: Deploy site
         id: deploy_main
+        continue-on-error: true
         uses: actions/deploy-pages@v4
       - name: Deploy to GitHub Pages (retry 1)
         id: deploy_retry1
-        if: failure() && steps.deploy_main.outcome == 'failure'
+        if: steps.deploy_main.outcome == 'failure'
+        continue-on-error: true
         uses: actions/deploy-pages@v4
       - name: Deploy to GitHub Pages (retry 2)
-        if: failure() && steps.deploy_retry1.outcome == 'failure'
+        if: steps.deploy_retry1.outcome == 'failure'
         uses: actions/deploy-pages@v4
