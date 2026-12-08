@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T13:35:35Z",
+  "generatedAt": "2026-12-08T04:26:03Z",
   "schemaVersion": 1,
   "sources": {
-    "nikkoOfficial": "ok (12)",
+    "nikkoOfficial": "parser-no-match",
     "iwateTourism": "ok (8)",
     "fukuokaTourism": "ok (5)",
     "jmaPhenology": "ok (52 stations, kaedeKoyo:ok, ichouKoyo:ok, kaedeRakuyo:ok, ichouRakuyo:ok)",
@@ -10,100 +10,100 @@
   },
   "reports": {
     "nikko-ryuzu": {
-      "status": "past",
-      "observedAt": "2026-11-09",
+      "status": "full",
+      "observedAt": "2026-10-17",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月17日現在の掲載状況"
     },
     "nikko-yutaki": {
-      "status": "past",
-      "observedAt": "2026-11-09",
+      "status": "full",
+      "observedAt": "2026-10-17",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月17日現在の掲載状況"
     },
     "nikko-senjogahara": {
-      "status": "past",
-      "observedAt": "2026-11-09",
+      "status": "full",
+      "observedAt": "2026-10-17",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月17日現在の掲載状況"
     },
     "nikko-odashiro": {
-      "status": "past",
-      "observedAt": "2026-11-09",
+      "status": "full",
+      "observedAt": "2026-10-17",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月17日現在の掲載状況"
     },
     "nikko-chuzenji": {
-      "status": "past",
-      "observedAt": "2026-11-23",
+      "status": "peak",
+      "observedAt": "2026-10-17",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月17日現在の掲載状況"
     },
     "nikko-iroha": {
-      "status": "past",
-      "observedAt": "2026-11-23",
+      "status": "starting",
+      "observedAt": "2026-10-17",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月17日現在の掲載状況"
     },
     "nikko-kirifuri": {
-      "status": "past",
-      "observedAt": "2026-11-09",
+      "status": "full",
+      "observedAt": "2026-10-17",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月17日現在の掲載状況"
     },
     "nikko-ryuokyo": {
-      "status": "past",
-      "observedAt": "2026-11-24",
+      "status": "starting",
+      "observedAt": "2026-10-18",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月18日更新の掲載状況"
     },
     "nikko-momiji": {
-      "status": "past",
-      "observedAt": "2026-11-24",
+      "status": "peak",
+      "observedAt": "2026-10-18",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "山頂と麓で色づきに差がある"
     },
     "nikko-heike": {
-      "status": "past",
-      "observedAt": "2026-11-19",
+      "status": "green",
+      "observedAt": "2026-10-15",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月15日更新の掲載状況"
     },
     "nikko-kirifuri-falls": {
-      "status": "past",
-      "observedAt": "2026-11-23",
+      "status": "green",
+      "observedAt": "2026-10-15",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "10月15日更新の掲載状況"
     },
     "nikko-temples": {
-      "status": "full",
-      "observedAt": "2026-12-02",
+      "status": "green",
+      "observedAt": "2026-09-13",
       "kind": "official",
       "sourceName": "日光市観光協会",
       "sourceUrl": "https://www.nikko-kankou.org/flowering/autumn-leaves",
-      "note": "公式サイトの色づき段階を反映（現地観測時刻とは異なる場合あり）"
+      "note": "9月13日更新。古い観測につき参考程度"
     },
     "nasu": {
       "status": "peak",
@@ -202,16 +202,16 @@
       "note": "公式サイトの色づき表記を反映（掲載日）"
     },
     "fukuoka-akizuki": {
-      "status": "peak",
-      "observedAt": "2026-11-30",
+      "status": "past",
+      "observedAt": "2026-12-07",
       "kind": "official",
       "sourceName": "福岡県観光連盟（クロスロードふくおか）",
       "sourceUrl": "https://www.crossroadfukuoka.jp/feature/autumn",
       "note": "公式サイトの色づき表記を反映（掲載日）"
     },
     "fukuoka-kamado": {
-      "status": "peak",
-      "observedAt": "2026-11-28",
+      "status": "past",
+      "observedAt": "2026-12-05",
       "kind": "official",
       "sourceName": "福岡県観光連盟（クロスロードふくおか）",
       "sourceUrl": "https://www.crossroadfukuoka.jp/feature/autumn",
@@ -428,7 +428,8 @@
         "lon": 136.2217,
         "events": {
           "kaedeKoyo": "2026-12-02",
-          "ichouKoyo": "2026-11-30"
+          "ichouKoyo": "2026-11-30",
+          "ichouRakuyo": "2026-12-07"
         }
       },
       {
@@ -445,7 +446,8 @@
         "lat": 36.15,
         "lon": 139.38,
         "events": {
-          "kaedeKoyo": "2026-12-02"
+          "kaedeKoyo": "2026-12-02",
+          "ichouKoyo": "2026-12-07"
         }
       },
       {
@@ -463,7 +465,8 @@
         "lat": 35.4,
         "lon": 136.7617,
         "events": {
-          "kaedeKoyo": "2026-11-30"
+          "kaedeKoyo": "2026-11-30",
+          "ichouKoyo": "2026-12-07"
         }
       },
       {
@@ -497,7 +500,8 @@
         "lon": 136.5183,
         "events": {
           "kaedeKoyo": "2026-11-27",
-          "ichouKoyo": "2026-11-27"
+          "ichouKoyo": "2026-11-27",
+          "kaedeRakuyo": "2026-12-07"
         }
       },
       {
@@ -506,7 +510,8 @@
         "lon": 138.4033,
         "events": {
           "kaedeKoyo": "2026-12-01",
-          "ichouKoyo": "2026-11-27"
+          "ichouKoyo": "2026-11-27",
+          "ichouRakuyo": "2026-12-07"
         }
       },
       {
@@ -515,7 +520,9 @@
         "lon": 139.75,
         "events": {
           "kaedeKoyo": "2026-11-30",
-          "ichouKoyo": "2026-11-24"
+          "ichouKoyo": "2026-11-24",
+          "kaedeRakuyo": "2026-12-07",
+          "ichouRakuyo": "2026-12-07"
         }
       },
       {
@@ -523,7 +530,8 @@
         "lat": 35.4383,
         "lon": 139.6517,
         "events": {
-          "ichouKoyo": "2026-12-04"
+          "ichouKoyo": "2026-12-04",
+          "ichouRakuyo": "2026-12-07"
         }
       },
       {
@@ -550,6 +558,7 @@
         "lat": 35.0133,
         "lon": 135.7317,
         "events": {
+          "kaedeKoyo": "2026-12-07",
           "ichouKoyo": "2026-11-30"
         }
       },
@@ -579,6 +588,7 @@
         "events": {
           "kaedeKoyo": "2026-11-24",
           "ichouKoyo": "2026-11-20",
+          "kaedeRakuyo": "2026-12-07",
           "ichouRakuyo": "2026-11-29"
         }
       },
@@ -588,7 +598,9 @@
         "lon": 133.925,
         "events": {
           "kaedeKoyo": "2026-12-01",
-          "ichouKoyo": "2026-12-02"
+          "ichouKoyo": "2026-12-02",
+          "kaedeRakuyo": "2026-12-07",
+          "ichouRakuyo": "2026-12-07"
         }
       },
       {
@@ -598,6 +610,7 @@
         "events": {
           "kaedeKoyo": "2026-11-30",
           "ichouKoyo": "2026-11-27",
+          "kaedeRakuyo": "2026-12-07",
           "ichouRakuyo": "2026-12-04"
         }
       },
@@ -606,7 +619,8 @@
         "lat": 34.6817,
         "lon": 135.5183,
         "events": {
-          "ichouKoyo": "2026-11-27"
+          "ichouKoyo": "2026-11-27",
+          "ichouRakuyo": "2026-12-07"
         }
       },
       {
@@ -634,6 +648,7 @@
         "lat": 33.5817,
         "lon": 130.375,
         "events": {
+          "kaedeKoyo": "2026-12-07",
           "ichouKoyo": "2026-12-02"
         }
       },
@@ -642,7 +657,8 @@
         "lat": 33.265,
         "lon": 130.305,
         "events": {
-          "ichouKoyo": "2026-12-01"
+          "ichouKoyo": "2026-12-01",
+          "ichouRakuyo": "2026-12-06"
         }
       },
       {
@@ -650,7 +666,9 @@
         "lat": 33.235,
         "lon": 131.6183,
         "events": {
-          "kaedeKoyo": "2026-11-25"
+          "kaedeKoyo": "2026-11-25",
+          "ichouKoyo": "2026-12-05",
+          "kaedeRakuyo": "2026-12-06"
         }
       },
       {
@@ -665,7 +683,9 @@
         "name": "熊本",
         "lat": 32.8133,
         "lon": 130.7067,
-        "events": {}
+        "events": {
+          "ichouRakuyo": "2026-12-07"
+        }
       },
       {
         "name": "鹿児島",
@@ -683,6 +703,7 @@
         "events": {
           "kaedeKoyo": "2026-11-26",
           "ichouKoyo": "2026-11-26",
+          "kaedeRakuyo": "2026-12-07",
           "ichouRakuyo": "2026-12-04"
         }
       },
@@ -692,7 +713,8 @@
         "lon": 132.7767,
         "events": {
           "kaedeKoyo": "2026-12-02",
-          "ichouKoyo": "2026-11-30"
+          "ichouKoyo": "2026-11-30",
+          "ichouRakuyo": "2026-12-07"
         }
       },
       {
@@ -710,7 +732,8 @@
         "lon": 133.5483,
         "events": {
           "kaedeKoyo": "2026-12-04",
-          "ichouKoyo": "2026-11-26"
+          "ichouKoyo": "2026-11-26",
+          "ichouRakuyo": "2026-12-07"
         }
       },
       {
@@ -718,7 +741,8 @@
         "lat": 34.0667,
         "lon": 134.5733,
         "events": {
-          "kaedeKoyo": "2026-11-30"
+          "kaedeKoyo": "2026-11-30",
+          "kaedeRakuyo": "2026-12-07"
         }
       },
       {
