@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:35:18Z",
+  "generatedAt": "2026-12-09T05:51:09Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "parser-no-match",
@@ -345,6 +345,7 @@
         "lat": 38.255,
         "lon": 140.345,
         "events": {
+          "kaedeKoyo": "2026-12-08",
           "ichouKoyo": "2026-11-18",
           "ichouRakuyo": "2026-11-25"
         }
@@ -429,6 +430,7 @@
         "events": {
           "kaedeKoyo": "2026-12-02",
           "ichouKoyo": "2026-11-30",
+          "kaedeRakuyo": "2026-12-08",
           "ichouRakuyo": "2026-12-07"
         }
       },
@@ -437,6 +439,7 @@
         "lat": 36.405,
         "lon": 139.06,
         "events": {
+          "kaedeKoyo": "2026-12-08",
           "ichouKoyo": "2026-11-19",
           "ichouRakuyo": "2026-12-01"
         }
@@ -457,7 +460,8 @@
         "events": {
           "kaedeKoyo": "2026-11-30",
           "ichouKoyo": "2026-12-03",
-          "kaedeRakuyo": "2026-12-04"
+          "kaedeRakuyo": "2026-12-04",
+          "ichouRakuyo": "2026-12-08"
         }
       },
       {
@@ -476,6 +480,7 @@
         "events": {
           "kaedeKoyo": "2026-11-28",
           "ichouKoyo": "2026-11-16",
+          "kaedeRakuyo": "2026-12-08",
           "ichouRakuyo": "2026-12-06"
         }
       },
@@ -541,6 +546,7 @@
         "events": {
           "kaedeKoyo": "2026-12-03",
           "ichouKoyo": "2026-11-30",
+          "kaedeRakuyo": "2026-12-08",
           "ichouRakuyo": "2026-12-03"
         }
       },
@@ -550,7 +556,8 @@
         "lon": 134.2383,
         "events": {
           "kaedeKoyo": "2026-12-04",
-          "ichouKoyo": "2026-11-30"
+          "ichouKoyo": "2026-11-30",
+          "ichouRakuyo": "2026-12-08"
         }
       },
       {
@@ -649,7 +656,8 @@
         "lon": 130.375,
         "events": {
           "kaedeKoyo": "2026-12-07",
-          "ichouKoyo": "2026-12-02"
+          "ichouKoyo": "2026-12-02",
+          "ichouRakuyo": "2026-12-08"
         }
       },
       {
@@ -693,7 +701,9 @@
         "lon": 130.5467,
         "events": {
           "kaedeKoyo": "2026-11-30",
-          "ichouKoyo": "2026-11-30"
+          "ichouKoyo": "2026-11-30",
+          "kaedeRakuyo": "2026-12-08",
+          "ichouRakuyo": "2026-12-08"
         }
       },
       {
@@ -731,7 +741,6 @@
         "lat": 33.5667,
         "lon": 133.5483,
         "events": {
-          "kaedeKoyo": "2026-12-04",
           "ichouKoyo": "2026-11-26",
           "ichouRakuyo": "2026-12-07"
         }
