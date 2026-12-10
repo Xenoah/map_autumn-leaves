@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T21:09:11Z",
+  "generatedAt": "2026-12-10T09:43:33Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "parser-no-match",
@@ -420,7 +420,8 @@
         "lat": 36.5483,
         "lon": 139.8683,
         "events": {
-          "kaedeKoyo": "2026-12-01"
+          "kaedeKoyo": "2026-12-01",
+          "ichouKoyo": "2026-12-09"
         }
       },
       {
@@ -470,7 +471,8 @@
         "lon": 136.7617,
         "events": {
           "kaedeKoyo": "2026-11-30",
-          "ichouKoyo": "2026-12-07"
+          "ichouKoyo": "2026-12-07",
+          "kaedeRakuyo": "2026-12-09"
         }
       },
       {
@@ -566,7 +568,8 @@
         "lon": 135.7317,
         "events": {
           "kaedeKoyo": "2026-12-07",
-          "ichouKoyo": "2026-11-30"
+          "ichouKoyo": "2026-11-30",
+          "ichouRakuyo": "2026-12-09"
         }
       },
       {
@@ -575,7 +578,8 @@
         "lon": 136.2433,
         "events": {
           "kaedeKoyo": "2026-11-30",
-          "ichouKoyo": "2026-11-27"
+          "ichouKoyo": "2026-11-27",
+          "ichouRakuyo": "2026-12-09"
         }
       },
       {
@@ -626,6 +630,7 @@
         "lat": 34.6817,
         "lon": 135.5183,
         "events": {
+          "kaedeKoyo": "2026-12-09",
           "ichouKoyo": "2026-11-27",
           "ichouRakuyo": "2026-12-07"
         }
@@ -676,7 +681,8 @@
         "events": {
           "kaedeKoyo": "2026-11-25",
           "ichouKoyo": "2026-12-05",
-          "kaedeRakuyo": "2026-12-06"
+          "kaedeRakuyo": "2026-12-06",
+          "ichouRakuyo": "2026-12-09"
         }
       },
       {
@@ -751,6 +757,7 @@
         "lon": 134.5733,
         "events": {
           "kaedeKoyo": "2026-11-30",
+          "ichouKoyo": "2026-12-09",
           "kaedeRakuyo": "2026-12-07"
         }
       },
