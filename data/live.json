@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:55:00Z",
+  "generatedAt": "2026-12-11T23:37:09Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "parser-no-match",
@@ -347,6 +347,7 @@
         "events": {
           "kaedeKoyo": "2026-12-08",
           "ichouKoyo": "2026-11-18",
+          "kaedeRakuyo": "2026-12-11",
           "ichouRakuyo": "2026-11-25"
         }
       },
@@ -421,7 +422,9 @@
         "lon": 139.8683,
         "events": {
           "kaedeKoyo": "2026-12-01",
-          "ichouKoyo": "2026-12-09"
+          "ichouKoyo": "2026-12-09",
+          "kaedeRakuyo": "2026-12-11",
+          "ichouRakuyo": "2026-12-11"
         }
       },
       {
@@ -500,7 +503,9 @@
         "name": "銚子",
         "lat": 35.7383,
         "lon": 140.8567,
-        "events": {}
+        "events": {
+          "ichouKoyo": "2026-12-11"
+        }
       },
       {
         "name": "津",
@@ -572,6 +577,7 @@
         "events": {
           "kaedeKoyo": "2026-12-07",
           "ichouKoyo": "2026-11-30",
+          "kaedeRakuyo": "2026-12-11",
           "ichouRakuyo": "2026-12-09"
         }
       },
@@ -582,6 +588,7 @@
         "events": {
           "kaedeKoyo": "2026-11-30",
           "ichouKoyo": "2026-11-27",
+          "kaedeRakuyo": "2026-12-11",
           "ichouRakuyo": "2026-12-09"
         }
       },
@@ -592,6 +599,7 @@
         "events": {
           "kaedeKoyo": "2026-12-04",
           "ichouKoyo": "2026-11-30",
+          "kaedeRakuyo": "2026-12-11",
           "ichouRakuyo": "2026-12-06"
         }
       },
@@ -674,6 +682,7 @@
         "lat": 33.265,
         "lon": 130.305,
         "events": {
+          "kaedeKoyo": "2026-12-11",
           "ichouKoyo": "2026-12-01",
           "ichouRakuyo": "2026-12-06"
         }
@@ -743,7 +752,9 @@
         "lon": 134.0533,
         "events": {
           "kaedeKoyo": "2026-11-30",
-          "ichouKoyo": "2026-11-26"
+          "ichouKoyo": "2026-11-26",
+          "kaedeRakuyo": "2026-12-11",
+          "ichouRakuyo": "2026-12-11"
         }
       },
       {
