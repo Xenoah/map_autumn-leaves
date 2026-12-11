@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:43:33Z",
+  "generatedAt": "2026-12-11T05:55:00Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "parser-no-match",
@@ -492,7 +492,8 @@
         "lon": 138.5533,
         "events": {
           "kaedeKoyo": "2026-12-04",
-          "ichouKoyo": "2026-11-29"
+          "ichouKoyo": "2026-11-29",
+          "ichouRakuyo": "2026-12-10"
         }
       },
       {
@@ -508,7 +509,8 @@
         "events": {
           "kaedeKoyo": "2026-11-27",
           "ichouKoyo": "2026-11-27",
-          "kaedeRakuyo": "2026-12-07"
+          "kaedeRakuyo": "2026-12-07",
+          "ichouRakuyo": "2026-12-10"
         }
       },
       {
@@ -559,6 +561,7 @@
         "events": {
           "kaedeKoyo": "2026-12-04",
           "ichouKoyo": "2026-11-30",
+          "kaedeRakuyo": "2026-12-10",
           "ichouRakuyo": "2026-12-08"
         }
       },
@@ -662,6 +665,7 @@
         "events": {
           "kaedeKoyo": "2026-12-07",
           "ichouKoyo": "2026-12-02",
+          "kaedeRakuyo": "2026-12-10",
           "ichouRakuyo": "2026-12-08"
         }
       },
