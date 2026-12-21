@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:21:37Z",
+  "generatedAt": "2026-12-21T00:26:03Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "parser-no-match",
@@ -549,6 +549,7 @@
         "lat": 35.4383,
         "lon": 139.6517,
         "events": {
+          "kaedeKoyo": "2026-12-20",
           "ichouKoyo": "2026-12-04",
           "ichouRakuyo": "2026-12-07"
         }
