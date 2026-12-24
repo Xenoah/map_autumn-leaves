@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T10:28:17Z",
+  "generatedAt": "2026-12-24T18:48:30Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "parser-no-match",
-    "iwateTourism": "ok (8)",
-    "fukuokaTourism": "ok (5)",
+    "iwateTourism": "page-date-out-of-range",
+    "fukuokaTourism": "ok (4)",
     "jmaPhenology": "ok (52 stations, kaedeKoyo:ok, ichouKoyo:ok, kaedeRakuyo:ok, ichouRakuyo:ok)",
     "communityReports": "ok (0)"
   },
@@ -137,70 +137,6 @@
       "sourceUrl": "https://www.alpen-route.com/autumn-leaves/",
       "note": "10月16日の公式色づき一覧で室堂平は「落葉」。高山は積雪に注意。"
     },
-    "iwate-hachimantai": {
-      "status": "past",
-      "observedAt": "2026-11-24",
-      "kind": "official",
-      "sourceName": "岩手県観光協会（いわての旅）",
-      "sourceUrl": "https://iwatetabi.jp/flower/autumnleaves/",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "iwate-chusonji": {
-      "status": "past",
-      "observedAt": "2026-11-24",
-      "kind": "official",
-      "sourceName": "岩手県観光協会（いわての旅）",
-      "sourceUrl": "https://iwatetabi.jp/flower/autumnleaves/",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "iwate-genbikei": {
-      "status": "past",
-      "observedAt": "2026-11-24",
-      "kind": "official",
-      "sourceName": "岩手県観光協会（いわての旅）",
-      "sourceUrl": "https://iwatetabi.jp/flower/autumnleaves/",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "wiki-28af1128788ace": {
-      "status": "past",
-      "observedAt": "2026-11-24",
-      "kind": "official",
-      "sourceName": "岩手県観光協会（いわての旅）",
-      "sourceUrl": "https://iwatetabi.jp/flower/autumnleaves/",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "wiki-8eb1da7eaa7ce7": {
-      "status": "past",
-      "observedAt": "2026-11-24",
-      "kind": "official",
-      "sourceName": "岩手県観光協会（いわての旅）",
-      "sourceUrl": "https://iwatetabi.jp/flower/autumnleaves/",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "wiki-51746474510660": {
-      "status": "past",
-      "observedAt": "2026-11-24",
-      "kind": "official",
-      "sourceName": "岩手県観光協会（いわての旅）",
-      "sourceUrl": "https://iwatetabi.jp/flower/autumnleaves/",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "wiki-7b2f105f7d230f": {
-      "status": "past",
-      "observedAt": "2026-11-24",
-      "kind": "official",
-      "sourceName": "岩手県観光協会（いわての旅）",
-      "sourceUrl": "https://iwatetabi.jp/flower/autumnleaves/",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "wiki-7d8d8d3b2d7367": {
-      "status": "past",
-      "observedAt": "2026-11-24",
-      "kind": "official",
-      "sourceName": "岩手県観光協会（いわての旅）",
-      "sourceUrl": "https://iwatetabi.jp/flower/autumnleaves/",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
     "fukuoka-akizuki": {
       "status": "past",
       "observedAt": "2026-12-07",
@@ -212,14 +148,6 @@
     "fukuoka-kamado": {
       "status": "past",
       "observedAt": "2026-12-05",
-      "kind": "official",
-      "sourceName": "福岡県観光連盟（クロスロードふくおか）",
-      "sourceUrl": "https://www.crossroadfukuoka.jp/feature/autumn",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "wiki-b1ab2539e9862b": {
-      "status": "past",
-      "observedAt": "2026-11-24",
       "kind": "official",
       "sourceName": "福岡県観光連盟（クロスロードふくおか）",
       "sourceUrl": "https://www.crossroadfukuoka.jp/feature/autumn",
