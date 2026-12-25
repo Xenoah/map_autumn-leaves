@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:48:30Z",
+  "generatedAt": "2026-12-25T01:22:45Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "parser-no-match",
@@ -383,7 +383,8 @@
         "lon": 139.38,
         "events": {
           "kaedeKoyo": "2026-12-02",
-          "ichouKoyo": "2026-12-07"
+          "ichouKoyo": "2026-12-07",
+          "ichouRakuyo": "2026-12-24"
         }
       },
       {
@@ -436,6 +437,7 @@
         "lon": 140.8567,
         "events": {
           "ichouKoyo": "2026-12-11",
+          "kaedeRakuyo": "2026-12-24",
           "ichouRakuyo": "2026-12-18"
         }
       },
@@ -649,6 +651,7 @@
         "lat": 32.8133,
         "lon": 130.7067,
         "events": {
+          "kaedeKoyo": "2026-12-24",
           "ichouRakuyo": "2026-12-07"
         }
       },
