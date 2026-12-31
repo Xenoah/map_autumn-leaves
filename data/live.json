@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T06:30:51Z",
+  "generatedAt": "2026-12-31T17:15:28Z",
   "schemaVersion": 1,
   "sources": {
     "nikkoOfficial": "parser-no-match",
     "iwateTourism": "page-date-out-of-range",
-    "fukuokaTourism": "ok (3)",
-    "jmaPhenology": "ok (52 stations, kaedeKoyo:ok, ichouKoyo:ok, kaedeRakuyo:ok, ichouRakuyo:ok)",
+    "fukuokaTourism": "ok (2)",
+    "jmaPhenology": "unavailable (kaedeKoyo:no-table, ichouKoyo:no-table, kaedeRakuyo:no-table, ichouRakuyo:no-table)",
     "communityReports": "ok (0)"
   },
   "reports": {
@@ -148,14 +148,6 @@
     "fukuoka-kamado": {
       "status": "past",
       "observedAt": "2026-12-05",
-      "kind": "official",
-      "sourceName": "福岡県観光連盟（クロスロードふくおか）",
-      "sourceUrl": "https://www.crossroadfukuoka.jp/feature/autumn",
-      "note": "公式サイトの色づき表記を反映（掲載日）"
-    },
-    "wiki-a82823ddd4db85": {
-      "status": "past",
-      "observedAt": "2026-12-01",
       "kind": "official",
       "sourceName": "福岡県観光連盟（クロスロードふくおか）",
       "sourceUrl": "https://www.crossroadfukuoka.jp/feature/autumn",
